@@ -90,7 +90,7 @@ class BusinessAccount(BankAccount):
         self._balance = self._balance - amount
         print(f"Payment of {amount} made from account {self.account_number}. "
               f"New balance: {self._balance:.2f}")
-# --- Create accounts ---
+
 acc1 = BankAccount("Iryna", "UA03", 1000)
 acc2 = BankAccount("Pedro", "UA04", 500)
 savings = SavingsAccount("Dolores", "UA05", 2000, interest_rate=5)
