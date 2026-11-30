@@ -16,5 +16,7 @@ print("-----------------------------------")
 for row in range(height):
     if row == 0 or row == height -1:
         print("*" * width)
+    elif width == 1:
+        print ("*")
     else:
         print("*" + " " * (width -2) + "*")
