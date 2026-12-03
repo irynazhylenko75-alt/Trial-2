@@ -79,13 +79,13 @@ class Product:
         if self != other:
             raise ValueError ("You cannot add different products")
         self.quantity = self.quantity + other.quantity
-            return self
+        return self
 
     def __mul__ (self, number):
         if not isinstance (number, int):
             return NotImplemented
-        self.quantity = self.quntity * number
-            return self
+        self.quantity = self.quatity * number
+        return self
           
 p1 = Product("Aspirin", 50, 100, "drugs")
 p2 = Product("Aspirin", 50, 40, "drugs")
