@@ -84,7 +84,7 @@ class Product:
     def __mul__ (self, number):
         if not isinstance (number, int):
             return NotImplemented
-        self.quantity = self.quatity * number
+        self.quantity = self.quantity * number
         return self
           
 p1 = Product("Aspirin", 50, 100, "drugs")
