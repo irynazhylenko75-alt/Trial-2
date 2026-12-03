@@ -78,12 +78,14 @@ class Product:
             return NotImplemented
         if self != other:
             raise ValueError ("You cannot add different products")
-        return Product (self.name, self.price, self.quantity + other.quantity, self.category)
+        self.quantity = self.quantity + other.quantity
+            return self
 
     def __mul__ (self, number):
         if not isinstance (number, int):
             return NotImplemented
-        return Product(self.name, self.price, self.quantity * number, self.category) 
+        self.quantity = self.quntity * number
+            return self
           
 p1 = Product("Aspirin", 50, 100, "drugs")
 p2 = Product("Aspirin", 50, 40, "drugs")
