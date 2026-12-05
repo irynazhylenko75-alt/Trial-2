@@ -1,0 +1,14 @@
+========== SALES ANALYTICS ==========
+Total sales: 180
+Total revenue: 2988550.00
+Average check: 55343.52
+
+Most popular product: iPad
+Highest revenue category: Laptops
+
+Top 5 products:
+1. MacBook Air - 767984.00
+2. iPhone - 607984.00
+3. iPad - 329980.00
+4. Mac mini - 289990.00
+5. iPad Air - 251991.00

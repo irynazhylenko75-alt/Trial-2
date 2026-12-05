@@ -1,0 +1,184 @@
+id,product,category,quantity,price,status
+1,Apple Watch,Wearables,3,18999.00,completed
+2,AirPods Pro,Accessories,1,11499.00,pending
+3,Apple Pencil,Accessories,4,4699.00,pending
+4,Apple Watch,Wearables,2,18999.00,completed
+5,iPad,Tablets,4,16499.00,cancelled
+6,MacBook Air,Laptops,1,47999.00,completed
+7,Apple Watch,Wearables,3,18999.00,pending
+8,Mac mini,Desktops,1,28999.00,completed
+9,iPad,Tablets,2,16499.00,completed
+10,AirTag,Accessories,1,1399.00,cancelled
+11,Magic Keyboard,Accessories,1,4799.00,completed
+12,MacBook Air,Laptops,5,47999.00,pending
+13,iPad Air,Tablets,1,27999.00,pending
+14,AirPods,Accessories,1,6299.00,pending
+15,iMac,Desktops,1,61999.00,pending
+16,iPad Air,Tablets,2,27999.00,pending
+17,iPad Air,Tablets,1,27999.00,completed
+18,MacBook Air,Laptops,2,47999.00,pending
+19,MacBook Pro,Laptops,4,74999.00,pending
+20,Apple Watch,Wearables,5,18999.00,cancelled
+21,MacBook Air,Laptops,5,47999.00,pending
+22,AirPods Pro,Accessories,4,11499.00,completed
+23,HomePod mini,Home,2,4599.00,completed
+24,iMac,Desktops,2,61999.00,pending
+25,iPhone,Smartphones,1,37999.00,completed
+26,iPhone,Smartphones,5,37999.00,completed
+27,Apple Watch,Wearables,3,18999.00,cancelled
+28,iPhone Pro,Smartphones,1,51999.00,pending
+29,Magic Keyboard,Accessories,4,4799.00,completed
+30,AirPods,Accessories,2,6299.00,cancelled
+31,MacBook Air,Laptops,5,47999.00,cancelled
+32,AirTag,Accessories,3,1399.00,completed
+33,iPhone,Smartphones,2,37999.00,cancelled
+34,Apple Pencil,Accessories,3,4699.00,cancelled
+35,iPad Air,Tablets,1,27999.00,cancelled
+36,AirPods,Accessories,4,6299.00,completed
+37,iPad Air,Tablets,1,27999.00,cancelled
+38,iPad,Tablets,3,16499.00,completed
+39,MacBook Pro,Laptops,3,74999.00,pending
+40,iPad Air,Tablets,5,27999.00,completed
+41,iPad,Tablets,3,16499.00,cancelled
+42,iPhone,Smartphones,1,37999.00,pending
+43,iPhone,Smartphones,1,37999.00,completed
+44,Apple Watch,Wearables,5,18999.00,cancelled
+45,Apple Watch,Wearables,1,18999.00,pending
+46,Magic Keyboard,Accessories,1,4799.00,cancelled
+47,iPad,Tablets,1,16499.00,pending
+48,AirTag,Accessories,5,1399.00,cancelled
+49,AirPods Pro,Accessories,4,11499.00,completed
+50,Mac mini,Desktops,2,28999.00,pending
+51,iPad,Tablets,2,16499.00,completed
+52,AirPods,Accessories,3,6299.00,cancelled
+53,AirPods,Accessories,4,6299.00,cancelled
+54,AirTag,Accessories,5,1399.00,cancelled
+55,iPhone,Smartphones,2,37999.00,cancelled
+56,Magic Keyboard,Accessories,5,4799.00,pending
+57,iPad,Tablets,1,16499.00,cancelled
+58,iPad,Tablets,4,16499.00,cancelled
+59,HomePod mini,Home,4,4599.00,completed
+60,Mac mini,Desktops,5,28999.00,completed
+61,Mac mini,Desktops,3,28999.00,completed
+62,MacBook Air,Laptops,4,47999.00,completed
+63,MacBook Pro,Laptops,4,74999.00,cancelled
+64,Magic Keyboard,Accessories,1,4799.00,completed
+65,Mac mini,Desktops,1,28999.00,pending
+66,AirTag,Accessories,5,1399.00,pending
+67,AirPods,Accessories,1,6299.00,pending
+68,MacBook Pro,Laptops,5,74999.00,cancelled
+69,MacBook Pro,Laptops,1,74999.00,cancelled
+70,iMac,Desktops,3,61999.00,pending
+71,Apple Pencil,Accessories,2,4699.00,pending
+72,iPhone Pro,Smartphones,5,51999.00,cancelled
+73,iPad,Tablets,4,16499.00,pending
+74,MacBook Pro,Laptops,1,74999.00,completed
+75,MacBook Air,Laptops,5,47999.00,cancelled
+76,HomePod mini,Home,1,4599.00,pending
+77,iPad,Tablets,3,16499.00,completed
+78,iPad Air,Tablets,5,27999.00,cancelled
+79,HomePod mini,Home,2,4599.00,completed
+80,iPhone,Smartphones,4,37999.00,pending
+81,iPhone Pro,Smartphones,1,51999.00,completed
+82,iMac,Desktops,3,61999.00,cancelled
+83,MacBook Air,Laptops,3,47999.00,pending
+84,HomePod mini,Home,3,4599.00,completed
+85,MacBook Pro,Laptops,1,74999.00,cancelled
+86,iPhone,Smartphones,3,37999.00,completed
+87,MacBook Air,Laptops,2,47999.00,completed
+88,iPad Air,Tablets,4,27999.00,cancelled
+89,iPhone Pro,Smartphones,3,51999.00,cancelled
+90,Apple Pencil,Accessories,4,4699.00,cancelled
+91,AirPods,Accessories,2,6299.00,pending
+92,HomePod mini,Home,3,4599.00,pending
+93,iPhone,Smartphones,2,37999.00,pending
+94,HomePod mini,Home,4,4599.00,completed
+95,iPhone Pro,Smartphones,1,51999.00,cancelled
+96,Apple Pencil,Accessories,2,4699.00,completed
+97,MacBook Pro,Laptops,1,74999.00,pending
+98,AirTag,Accessories,5,1399.00,pending
+99,AirTag,Accessories,3,1399.00,completed
+100,iPhone Pro,Smartphones,1,51999.00,completed
+101,MacBook Air,Laptops,4,47999.00,completed
+102,iPad,Tablets,5,16499.00,cancelled
+103,Apple Watch,Wearables,5,18999.00,cancelled
+104,iMac,Desktops,5,61999.00,pending
+105,Apple Pencil,Accessories,4,4699.00,cancelled
+106,Magic Keyboard,Accessories,5,4799.00,completed
+107,iPhone,Smartphones,1,37999.00,cancelled
+108,MacBook Air,Laptops,5,47999.00,cancelled
+109,Magic Keyboard,Accessories,1,4799.00,pending
+110,iPhone,Smartphones,4,37999.00,completed
+111,HomePod mini,Home,2,4599.00,pending
+112,AirPods,Accessories,2,6299.00,pending
+113,iPhone,Smartphones,5,37999.00,cancelled
+114,Mac mini,Desktops,2,28999.00,pending
+115,AirPods,Accessories,3,6299.00,cancelled
+116,Mac mini,Desktops,5,28999.00,cancelled
+117,iPad Air,Tablets,3,27999.00,pending
+118,iPhone,Smartphones,1,37999.00,completed
+119,iPad,Tablets,5,16499.00,completed
+120,AirTag,Accessories,3,1399.00,completed
+121,Apple Pencil,Accessories,4,4699.00,cancelled
+122,AirPods,Accessories,2,6299.00,cancelled
+123,HomePod mini,Home,4,4599.00,cancelled
+124,Apple Pencil,Accessories,5,4699.00,pending
+125,MacBook Pro,Laptops,1,74999.00,cancelled
+126,HomePod mini,Home,1,4599.00,pending
+127,AirTag,Accessories,1,1399.00,completed
+128,Magic Keyboard,Accessories,1,4799.00,pending
+129,iPad Air,Tablets,2,27999.00,cancelled
+130,MacBook Air,Laptops,4,47999.00,cancelled
+131,AirPods,Accessories,1,6299.00,pending
+132,Magic Keyboard,Accessories,1,4799.00,pending
+133,iMac,Desktops,5,61999.00,cancelled
+134,AirPods,Accessories,5,6299.00,pending
+135,Mac mini,Desktops,3,28999.00,cancelled
+136,iPhone,Smartphones,5,37999.00,cancelled
+137,iPhone Pro,Smartphones,1,51999.00,completed
+138,Apple Pencil,Accessories,5,4699.00,pending
+139,iPhone,Smartphones,4,37999.00,pending
+140,Magic Keyboard,Accessories,5,4799.00,completed
+141,iMac,Desktops,5,61999.00,pending
+142,Apple Watch,Wearables,1,18999.00,pending
+143,iPad Air,Tablets,4,27999.00,cancelled
+144,AirPods Pro,Accessories,1,11499.00,cancelled
+145,iPhone,Smartphones,1,37999.00,completed
+146,Apple Pencil,Accessories,2,4699.00,cancelled
+147,iPad,Tablets,5,16499.00,completed
+148,Mac mini,Desktops,5,28999.00,pending
+149,AirTag,Accessories,4,1399.00,cancelled
+150,iPhone Pro,Smartphones,4,51999.00,cancelled
+151,MacBook Air,Laptops,5,47999.00,completed
+152,iPhone Pro,Smartphones,5,51999.00,cancelled
+153,iPad,Tablets,3,16499.00,cancelled
+154,iPhone,Smartphones,3,37999.00,pending
+155,iPhone Pro,Smartphones,3,51999.00,cancelled
+156,Apple Pencil,Accessories,1,4699.00,cancelled
+157,MacBook Pro,Laptops,3,74999.00,cancelled
+158,iPhone,Smartphones,4,37999.00,cancelled
+159,iPhone,Smartphones,4,37999.00,cancelled
+160,Magic Keyboard,Accessories,4,4799.00,cancelled
+161,MacBook Air,Laptops,2,47999.00,cancelled
+162,AirTag,Accessories,3,1399.00,cancelled
+163,Mac mini,Desktops,1,28999.00,completed
+164,Apple Watch,Wearables,5,18999.00,pending
+165,Apple Pencil,Accessories,4,4699.00,pending
+166,iPad,Tablets,4,16499.00,cancelled
+167,iPad,Tablets,4,16499.00,cancelled
+168,AirPods,Accessories,4,6299.00,completed
+169,Apple Watch,Wearables,5,18999.00,cancelled
+170,MacBook Air,Laptops,2,47999.00,pending
+171,AirTag,Accessories,5,1399.00,completed
+172,Magic Keyboard,Accessories,5,4799.00,pending
+173,AirTag,Accessories,4,1399.00,cancelled
+174,Magic Keyboard,Accessories,2,4799.00,completed
+175,MacBook Air,Laptops,2,47999.00,cancelled
+176,MacBook Pro,Laptops,4,74999.00,pending
+177,AirPods Pro,Accessories,3,11499.00,completed
+178,iMac,Desktops,1,61999.00,pending
+179,iPad Air,Tablets,3,27999.00,completed
+180,iPhone Pro,Smartphones,1,51999.00,completed
+181,MacBook Pro,Laptops,-7,74999.00,completed
+182,iPad,Tablets,1,abc,completed
+183,AirPods,Accessories,3,6299.00,unknown
