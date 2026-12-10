@@ -40,4 +40,4 @@ multiprocessing_time=time.perf_counter()-start_time
 print("=Multiprocessed variant=")
 print(f"Number of processes: {number_processes}")
 print(f"Result: {multiprocessing_result}")
-print(f"Performance time: {multiprocessing_time:.2f} с")
+print(f"Performance time: {multiprocessing_time:.2f} seconds")
